@@ -121,6 +121,7 @@ namespace RobRunTurkce
   (seçeneksiz)                  Arayüzü açar (oyuncular için)
   --oyun <klasör>               Oyun klasörünü elle belirtir
   --kur --kabul                 Arayüzsüz kurar (riskleri kabul ettiğinizi belirtir)
+  --zorla                       (--kur ile) Oyun açıkken de önbellek dosyalarını yazar (sonraki açılışta geçerli olur)
   --kaldir                      Arayüzsüz kaldırır
   --durum                       Kurulum durumunu gösterir
   --disa-aktar <dosya.json>     Oyundaki İngilizce metinleri + mevcut çevirileri dışa aktarır (çevirmenler için)

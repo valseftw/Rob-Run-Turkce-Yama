@@ -25,11 +25,11 @@ Arka planda olanlar:
    RobRunTurkceYama.exe --ceviri translations/tr.json --kopyaya C:\deneme
    ```
    Rapordaki "hatalı" satırlar biçimi bozan çevirilerdir. Bunlar oyuna yazılmaz, yerlerinde İngilizce kalır.
-5. `translations/tr.json` içindeki `_bilgi.surum` değerini artırın (ör. `1.0.0` → `1.0.1`). Programda değişiklik yaptıysanız `RobRunTurkce.csproj` içindeki `<Version>` değerini de artırın.
-6. `build.ps1` betiğini çalıştırın. Betik `dist/` klasörüne exe'yi, `tr.json` dosyasını ve gizli anahtarla imzalanmış `SHA256SUMS.txt` / `SHA256SUMS.txt.sig` çiftini koyar.
-7. GitHub'da yeni bir release yayımlayın ve bu dört dosyayı ekleyin. Oyuncuların programları yeni çeviriyi kendiliğinden indirir (imzası doğrulanınca). Yeni exe ise ana pencerede "Güncelle" kartıyla sunulur, başlatıcıda kendiliğinden kurulur.
+5. `translations/tr.json` içindeki `_bilgi.surum` değerini artırın (ör. `1.2.0` → `1.3.0`). Rehber verisini güncellediyseniz `wiki/wiki.json` içindeki `_bilgi.surum` değerini, programda değişiklik yaptıysanız `RobRunTurkce.csproj` içindeki `<Version>` değerini de artırın.
+6. `build.ps1` betiğini çalıştırın. Betik `dist/` klasörüne `RobRunTurkceYama.exe`, `tr.json`, `wiki.json` ve gizli anahtarla imzalanmış `SHA256SUMS.txt` / `SHA256SUMS.txt.sig` çiftini (toplam beş dosya) koyar.
+7. GitHub'da yeni bir release yayımlayın ve bu beş dosyayı ekleyin. Oyuncuların programları yeni çeviriyi ve rehber verisini kendiliğinden indirir (imzası doğrulanınca). Yeni exe ise ana pencerede "Güncelle" kartıyla sunulur, başlatıcıda kendiliğinden kurulur.
 
-Yalnızca çeviri değiştiyse yeni exe yayımlamak gerekmez. Ama release yine de dört dosyayı içermelidir; özet listesindeki program sürümü aynı kaldığı için oyuncular exe güncellemesi görmez.
+Yalnızca çeviri veya rehber değiştiyse yeni exe yayımlamak gerekmez. Ama release yine de beş dosyayı içermelidir; özet listesindeki program sürümü aynı kaldığı için oyuncular exe güncellemesi görmez.
 
 ## Oyun yapısı değişirse
 

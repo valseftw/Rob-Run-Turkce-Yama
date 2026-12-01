@@ -6,7 +6,7 @@ ROB RUN (Kefir, Steam) için **topluluk yapımı, açık kaynak** Türkçe çevi
 
 ![Giriş ekranı](docs/ekran/sayfa1.png)
 
-Oyundaki 4.800'den fazla metni (menüler, eşyalar, görevler, NPC diyalogları, ipuçları) Türkçeye çevirir. Oyunun yazı tiplerinde olmayan **ı İ ş Ş ğ Ğ** harflerini de ekler. **Oyun klasöründeki (Steam) hiçbir dosyayı değiştirmez.**
+Oyundaki 4.991 metnin tamamını (menüler, eşyalar, görevler, NPC diyalogları, ipuçları, sunucu ve mod ekranları) Türkçeye çevirir. Oyunun yazı tiplerinde olmayan **ı İ ş Ş ğ Ğ** harflerini de ekler. **Oyun klasöründeki (Steam) hiçbir dosyayı değiştirmez.**
 
 > ⚠️ **Bu yama resmi değildir ve hesap kapatma (ban) riski taşır.** Kurmadan önce [RISKLER.md](RISKLER.md) dosyasını mutlaka okuyun.
 > Kısaca: ROB RUN, Easy Anti-Cheat kullanır ve kullanım koşulları çeviri yapmayı yasaklar. Yama oyun dosyalarına dokunmaz ama oyun yine de değiştirilmiş içerik yükler; riski kurulumu yapan kişi üstlenir. "%0 ban riski" diye bir şey yoktur.
@@ -163,6 +163,7 @@ RobRunTurkceYama.exe --kopyaya C:\deneme --font-onizleme C:\deneme\onizleme
 
 Bu komut oyuna ve önbelleğe dokunmadan yamalı paketleri `C:\deneme` klasörüne yazar ve üretilen harflerin PNG önizlemelerini oluşturur. Tüm seçenekler için `--yardim` komutunu kullanın. Örnekler:
 - `--onbellek-klasoru` gerçek önbellek yerine bir deneme klasörü kullanır.
+- `--kur --kabul --zorla` oyun açıkken de önbellek dosyalarını hazırlar (çalışan oyuna dokunmaz; değişiklik bir sonraki açılışta geçerli olur).
 - `--guncelleme-denetle` son sürümün imzasını doğrulayıp sürümleri yazar ve hiçbir şeyi değiştirmez.
 - `--baslat --deneme` başlatıcıyı oyunu açmadan çalıştırır.
 

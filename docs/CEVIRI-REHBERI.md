@@ -18,7 +18,14 @@ Hedef: oyuncu dilinde, doğal, kısa ve net bir Türkçe. Hitapta "sen" kullanı
 | Dirty cash / Cash | Kara para / Nakit | |
 | Credits | Kredi | Banka hesabındaki temiz para |
 | District | Bölge | |
-| State (realm) | Eyalet | |
+| State (realm) / Server | Eyalet / Sunucu | İngilizcede "State" → Eyalet, "Server" → Sunucu |
+| First-Timers / Veterans / Repeat Offenders | Acemiler / Kıdemliler / Sabıkalılar | Sunucu kademeleri |
+| Streamer Mode | Yayıncı Modu | |
+| Solo Mode / Mixed Mode | Solo Mod / Karma Mod | |
+| Solo vs Solo / Solo vs Party | Solo vs Solo / Solo vs Grup | |
+| Battle Pass | Battle Pass | Çevrilmez ("Battle Pass parası") |
+| Land ownership | Arazi sahipliği | |
+| Trunk | Bagaj | |
 | Clan | Klan | |
 | Party | Grup | |
 | Claim / Sit-down | Talep / Masa | Klan çatışması öncesi aşama |
