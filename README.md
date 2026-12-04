@@ -6,7 +6,7 @@ ROB RUN (Kefir, Steam) için **topluluk yapımı, açık kaynak** Türkçe çevi
 
 ![Giriş ekranı](docs/ekran/sayfa1.png)
 
-Oyundaki 4.991 metnin tamamını (menüler, eşyalar, görevler, NPC diyalogları, ipuçları, sunucu ve mod ekranları) Türkçeye çevirir. Oyunun yazı tiplerinde olmayan **ı İ ş Ş ğ Ğ** harflerini de ekler. **Oyun klasöründeki (Steam) hiçbir dosyayı değiştirmez.**
+Oyundaki 5.023 metnin tamamını (menüler, eşyalar, görevler, NPC diyalogları, ipuçları, sunucu ve mod ekranları) Türkçeye çevirir. Oyunun yazı tiplerinde olmayan **ı İ ş Ş ğ Ğ** harflerini de ekler. **Oyun klasöründeki (Steam) hiçbir dosyayı değiştirmez.**
 
 > ⚠️ **Bu yama resmi değildir ve hesap kapatma (ban) riski taşır.** Kurmadan önce [RISKLER.md](RISKLER.md) dosyasını mutlaka okuyun.
 > Kısaca: ROB RUN, Easy Anti-Cheat kullanır ve kullanım koşulları çeviri yapmayı yasaklar. Yama oyun dosyalarına dokunmaz ama oyun yine de değiştirilmiş içerik yükler; riski kurulumu yapan kişi üstlenir. "%0 ban riski" diye bir şey yoktur.
